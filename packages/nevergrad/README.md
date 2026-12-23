@@ -13,6 +13,16 @@ Run the visual multi-optimizer benchmark & hyperparameter tuning showcase:
 
 ---
 
+## Installation
+
+```bash
+./lipip install nevergrad
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+---
+
 ## Side-by-Side: Python Nevergrad vs. LiTorch (`packages/nevergrad`)
 
 | Python (`import nevergrad as ng`) | LiTorch (`(import "nevergrad" as 'ng)`) |
@@ -112,3 +122,7 @@ Run the visual multi-optimizer benchmark & hyperparameter tuning showcase:
 ```bash
 ./litorch tests/test_nevergrad.scm
 ```
+
+---
+
+← Back to [litorch-math README](../../README.md)

@@ -1,4 +1,4 @@
-;; examples/applied-math/optim_demo.scm — Numerical Optimization Library Benchmark (`packages/nummath/optim.scm`)
+;; examples/applied-math/optim_demo.scm — Numerical Optimization Library Benchmark (`packages/optim`)
 ;;
 ;; Compares Conjugate Gradient variants (Polak-Ribiere+, Fletcher-Reeves,
 ;; Hestenes-Stiefel, Dai-Yuan, Hager-Zhang), Quasi-Newton (BFGS & L-BFGS),
@@ -9,7 +9,7 @@
 ;; Usage:
 ;;   ./litorch examples/applied-math/optim_demo.scm
 
-(import "nummath.optim")
+(import "optim")
 (import "nnlib")
 
 (define (pad-right s w)

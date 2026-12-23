@@ -40,11 +40,8 @@
 ;;                        2D FFT/DST Poisson, Crank-Nicolson Heat, 1D Wave, Method of Lines,
 ;;                        Two-Phase Simplex LP, Lawson-Hanson NNLS, ADMM QP & Lasso,
 ;;                        Nelder-Mead, and Differential Evolution
-;;  11. optim.scm       — Unconstrained gradient & second-order optimization: Strong-Wolfe
-;;                        line search, Polak-Ribiere/Fletcher-Reeves/Hestenes-Stiefel/Dai-Yuan CG,
-;;                        BFGS, L-BFGS, Newton-CG, and `minimize`
 
-(define __doc__ "Applied mathematics & numerical methods library for LiTorch (ODEs, quadrature, roots, splines, special functions, matrix functions, iterative linalg, wavelets/DCT, stats/Kalman, Sinkhorn OT, PDEs, LP/QP/ADMM, CG/BFGS/L-BFGS/Newton-CG).")
+(define __doc__ "Applied mathematics & numerical methods library for LiTorch (ODEs, quadrature, roots, splines, special functions, matrix functions, iterative linalg, wavelets/DCT, stats/Kalman, Sinkhorn OT, PDEs, LP/QP/ADMM).")
 
 (load "special.scm")
 (load "quad.scm")
@@ -56,4 +53,3 @@
 (load "stats.scm")
 (load "ot_geom.scm")
 (load "pde_lp.scm")
-(load "optim.scm")

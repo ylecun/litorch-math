@@ -1,0 +1,6 @@
+((name . "optim")
+ (version . "1.0.0")
+ (description . "Numerical & scientific optimization: Strong-Wolfe line search, Nonlinear & Linear CG, BFGS, L-BFGS, Hessian-Free Newton-CG, Barzilai-Borwein, Nelder-Mead, and minimize")
+ (author . "LiTorch")
+ (entry . "init.scm")
+ (dependencies . ()))

@@ -4,6 +4,18 @@ LiTorch provides a native C++17 binding to **Meta's FAISS 1.14+** (`src/faiss_ex
 
 ---
 
+## Installation
+
+```bash
+./lipip install faiss --sys-deps
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math --sys-deps
+```
+
+**Native Dependency:** Meta FAISS C++ library (`libfaiss`) + OpenBLAS/OpenMP.
+
+---
+
 ## Installation & Building
 
 Run the one-command setup script to install `libfaiss` (CPU + OpenBLAS + OpenMP) into `.opt/faiss` and compile `build/liblitorch_faiss.so`:
@@ -77,10 +89,9 @@ make faiss
 ---
 
 ## Demo & Tests
-- Benchmark & neural retrieval demo: [`examples/algorithms/faiss_demo.scm`](../examples/algorithms/faiss_demo.scm)
-- Automated test suite: [`tests/test_faiss.scm`](../tests/test_faiss.scm)
+- Benchmark & neural retrieval demo: [`examples/algorithms/faiss_demo.scm`](../../examples/algorithms/faiss_demo.scm)
+- Automated test suite: [`tests/test_faiss.scm`](../../tests/test_faiss.scm)
 
-<!-- doc-nav -->
 ---
 
-← Previous: [DWIM & PyTorch Translators](translators.md) · [Documentation Index](README.md) · Next: [LiTorch IDE](ide.md) →
+← Back to [litorch-math README](../../README.md)

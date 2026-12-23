@@ -9,6 +9,16 @@ Load via:
 
 ---
 
+## Installation
+
+```bash
+./lipip install gofai
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+---
+
 ## 1. Robinson Unification & Logic Variables
 
 Logic variables are symbols starting with `?` (`?x`, `?who`, `?parent`); `?_` is an anonymous wildcard.
@@ -113,7 +123,6 @@ Supports multiple `is-a` inheritance, default slots, slot overrides, and procedu
 ./litorch tests/test_gofai.scm
 ```
 
-<!-- doc-nav -->
 ---
 
-← Previous: [Sym, Control/MPC, PPL & Z3](advanced_libraries.md) · [Documentation Index](README.md) · Next: [Lean 4 & Proof World Model](lean.md) →
+← Back to [litorch-math README](../../README.md)

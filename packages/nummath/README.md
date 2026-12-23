@@ -14,6 +14,16 @@ Run the interactive showcase:
 
 ---
 
+## Installation
+
+```bash
+./lipip install nummath
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+---
+
 ## Submodule Overview
 
 ### 1. Special Functions & Orthogonal Polynomials (`special.scm`)
@@ -75,11 +85,7 @@ Run the interactive showcase:
 - **PDEs**: `poisson-2d-fft` (exact $O(N \log N)$ 2D DST-I Dirichlet Poisson), `heat-1d-cn` (Crank-Nicolson), `wave-1d`, `pde-mol` (Method of Lines).
 - **Constrained / Convex / Derivative-Free / Global**: `linprog` (Two-Phase Revised Simplex), `nnls` (Lawson-Hanson), `quadprog` (ADMM QP), `admm-lasso`, `nelder-mead`, `differential-evolution`.
 
-### 11. Unconstrained Gradient & Second-Order Optimization (`optim.scm`)
-*(Full reference: [`docs/optim.md`](optim.md); load standalone via `(import "nummath.optim")`)*
-- **Conjugate Gradient**: `PolakRibiereCG` (`'cg-pr+`/`'cg-pr`), `FletcherReevesCG` (`'cg-fr`), `HestenesStiefelCG` (`'cg-hs`), `DaiYuanCG` (`'cg-dy`), `HagerZhangCG` (`'cg-hz`), `NonlinearCG`, `linear-cg`.
-- **Quasi-Newton & Hessian-Free**: `BFGS`, `LBFGS` (Two-Loop Recursion), `NewtonCG` (Pearlmutter Hessian-vector products via double-backprop).
-- **First-Order, Line Search & Functional API**: `GradientDescent`, `BarzilaiBorwein`, `NelderMead`, `line-search-strong-wolfe`, `line-search-armijo`, and `(minimize f x0 ...)`.
+*(For unconstrained gradient, quasi-Newton, and second-order optimization — Strong-Wolfe CG, BFGS, L-BFGS, Hessian-Free Newton-CG, Barzilai-Borwein, and `minimize` — see the companion package [`packages/optim`](../optim/README.md).)*
 
 ---
 
@@ -88,3 +94,7 @@ Run the interactive showcase:
 ```bash
 ./litorch tests/test_nummath.scm
 ```
+
+---
+
+← Back to [litorch-math README](../../README.md) · Companion package: [`optim`](../optim/README.md)

@@ -13,6 +13,16 @@ Run the 4-panel visual graph showcase (Karate Club spectral communities, PageRan
 
 ---
 
+## Installation
+
+```bash
+./lipip install graph
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+---
+
 ## Adding & Removing Nodes and Edges
 
 Both **`(gr.Graph)`** (undirected) and **`(gr.DiGraph)`** (directed) accept symbols (`'A`), strings (`"NYC"`), or integers (`0..33`) as node IDs. Every mutating method (`add-node!`, `add-nodes!`, `set-node-attr!`, `add-edge!`, `add-edges!`, `remove-edge!`, `remove-node!`) returns `self`.
@@ -147,3 +157,7 @@ Both **`(gr.Graph)`** (undirected) and **`(gr.DiGraph)`** (directed) accept symb
 ```bash
 ./litorch tests/test_graph.scm
 ```
+
+---
+
+← Back to [litorch-math README](../../README.md)

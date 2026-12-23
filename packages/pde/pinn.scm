@@ -3,7 +3,7 @@
 ;; ============================================================================
 ;;
 ;; Powered by LiTorch's exact higher-order PyTorch `autograd-grad` (`create-graph? = #t`),
-;; `lib/nnlib` neural modules, and `packages/nummath/optim.scm`!
+;; `lib/nnlib` neural modules, and `packages/optim`!
 ;;
 ;; Provides:
 ;;   - Higher-order exact PDE derivatives via PyTorch double-backprop:
@@ -16,6 +16,7 @@
 ;;     by backpropagating PyTorch autograd through the PDE time-stepper!
 
 (import "nnlib")
+(import "optim")
 
 ;; ==================== 1. Exact Higher-Order Autograd PDE Derivatives ====================
 
@@ -88,7 +89,7 @@ Returns dict `'loss-init`, `'loss-final`, `'history`."
                 (println (format "  [PINN Adam ~a/~a] loss = ~a" (+ step 1) adam-steps lv))))
             (L 'backward!)
             (opt 'step!)))
-        ;; Optional L-BFGS polishing (from packages/nummath/optim.scm!) for crisp PDE residuals
+        ;; Optional L-BFGS polishing (from packages/optim) for crisp PDE residuals
         (when (> lbfgs-steps 0)
           (let ((lbfgs (LBFGS params 'history 10)))
             (let ((res (lbfgs 'optimize! (lambda () (loss-fn self)) lbfgs-steps 1e-9)))

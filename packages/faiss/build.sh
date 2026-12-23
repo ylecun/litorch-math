@@ -34,18 +34,15 @@ fi
 
 DEST="${PKG_DIR}/.opt/faiss"
 FAISS_PREFIX=""
-for d in "$DEST" /opt/homebrew /usr/local /usr; do
+for d in "$DEST" "${LITORCH_ROOT}/.opt/faiss" /opt/homebrew /usr/local /usr; do
     [ -f "$d/include/faiss/Index.h" ] && FAISS_PREFIX="$d" && break
 done
 if [ -z "$FAISS_PREFIX" ]; then
-    if command -v conda >/dev/null 2>&1; then
-        echo "[faiss] Installing libfaiss CPU via conda-forge into $DEST..."
-        conda create -y -p "$DEST" -c conda-forge --override-channels "libfaiss=*=*_cpu"
-        FAISS_PREFIX="$DEST"
-    else
-        echo "Error: FAISS headers not found. Run './lipip install faiss --sys-deps' or install libfaiss-dev." >&2
-        exit 1
-    fi
+    echo "Error: FAISS headers not found." >&2
+    echo "Install them with './lipip install faiss --sys-deps', or directly via your OS package manager:" >&2
+    echo "  Ubuntu/Debian: sudo apt-get install -y libfaiss-dev" >&2
+    echo "  macOS:         brew install faiss" >&2
+    exit 1
 fi
 FAISS_INC=""
 FAISS_LD=""

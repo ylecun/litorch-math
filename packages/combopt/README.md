@@ -13,6 +13,18 @@ Run the multi-problem showcase demo (MILP, QUBO Parallel SA vs Parallel Temperin
 
 ---
 
+## Installation
+
+```bash
+./lipip install combopt
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+**Dependencies:** `sat` (automatically resolved by `lipip`).
+
+---
+
 ## 1. Linear & Mixed-Integer Linear Programming (`lp-solve`, `milp-solve`, `MILPModel`)
 
 - **`lp-solve`**: Two-Phase Revised/Tableau Simplex with Bland anti-cycling, supporting `'<=`, `'>=`, `'=`, arbitrary finite/infinite `[lb, ub]` bounds (including free variables), and `'min`/`'max` objectives.
@@ -80,3 +92,7 @@ Work over **any** custom discrete representation (bitstrings, permutations, part
 - **`(co.genetic-algorithm energy-fn ['mode 'binary\|'permutation\|'custom] ['dim D] ['pop-size 60] ['generations 150])`**
 - **`(co.large-neighborhood-search init-state energy-fn destroy-fn repair-fn ['iters 300])`**
 - **`(co.multi-start-local-search init-fn energy-fn neighbors-fn ['restarts 20] ['strategy 'best\|'first])`**
+
+---
+
+← Back to [litorch-math README](../../README.md)

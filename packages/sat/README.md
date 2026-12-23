@@ -13,6 +13,16 @@ Run the interactive showcase demo (CDCL vs Pigeonhole UNSAT, World's Hardest Sud
 
 ---
 
+## Installation
+
+```bash
+./lipip install sat
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+---
+
 ## Core CDCL Solver (`CDCLSolver` & `sat-solve`)
 
 The core engine (`packages/sat/cdcl.scm`) implements modern CDCL architecture:
@@ -102,3 +112,7 @@ The core engine (`packages/sat/cdcl.scm`) implements modern CDCL architecture:
   - `(sat.solve-graph-coloring num-nodes edges k)` — k-coloring decision & witness
   - `(sat.solve-latin-square n ['fixed ...])` — Latin squares with pre-filled clues
   - `(sat.pigeonhole-cnf pigeons holes)` & `(sat.random-ksat-cnf n m ['k 3] ['seed s])`
+
+---
+
+← Back to [litorch-math README](../../README.md)

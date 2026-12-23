@@ -15,6 +15,16 @@ Run the terminal or interactive animated Qt 6 GUI showcase:
 
 ---
 
+## Installation
+
+```bash
+./lipip install pde
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+---
+
 ## Submodule Overview
 
 ### 1. Grids, Boundary Conditions & Differentiable Operators (`grids.scm`)
@@ -67,3 +77,7 @@ Run the terminal or interactive animated Qt 6 GUI showcase:
 ```bash
 ./litorch tests/test_pde.scm
 ```
+
+---
+
+← Back to [litorch-math README](../../README.md)

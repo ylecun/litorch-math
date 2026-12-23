@@ -11,5 +11,4 @@
    ((name . "Meta FAISS C++ library (libfaiss)")
     (header . "faiss/Index.h")
     (apt . ("libfaiss-dev"))
-    (brew . ("faiss"))
-    (conda . ("libfaiss"))))))
+    (brew . ("faiss"))))))

@@ -13,6 +13,16 @@ Run the showcase discovery demo (with optional `packages/plot` visualization):
 
 ---
 
+## Installation
+
+```bash
+./lipip install symreg
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+---
+
 ## Three Complementary Discovery Engines
 
 | Engine | Entry Point | Best For |
@@ -107,3 +117,7 @@ Because expressions are plain Scheme S-expressions (`'(+ (* 2.5 (sin x0)) (sq x1
 ```bash
 ./litorch tests/test_symreg.scm
 ```
+
+---
+
+← Back to [litorch-math README](../../README.md)

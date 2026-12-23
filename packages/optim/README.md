@@ -1,17 +1,27 @@
-# Numerical Optimization Submodule (`packages/nummath/optim.scm`)
+# Numerical & Scientific Optimization (`packages/optim`)
 
-`packages/nummath/optim.scm` (part of [`packages/nummath`](nummath.md)) implements textbook numerical & scientific optimization algorithms (Nocedal & Wright, *Numerical Optimization*) built natively on LiTorch's PyTorch tensors and autograd.
+`packages/optim` implements textbook numerical & scientific optimization algorithms (Nocedal & Wright, *Numerical Optimization*) built natively on LiTorch's PyTorch tensors and autograd.
 
 It works seamlessly in **two modes**:
 1. **High-level functional `(minimize f x0 ...)`** — automatically differentiates `f(x)` via PyTorch autograd (or accepts an optional analytical `'grad` function).
 2. **Stateful `Optimizer` classes over `(model 'parameters)`** — train any `nnlib` `Module`, `EBM`, or arbitrary list of parameter tensors using `(opt 'step! closure)` or `(opt 'optimize! closure max-iter [tol])`.
 
 ```scheme
-(import "nummath.optim")          ; load optimization submodule directly
-;; or:
-(import "nummath")                ; load full applied math + optimization suite
-(import "nummath.optim" as 'opt)  ; namespaced import
+(import "optim")              ; load globally
+(import "optim" as 'opt)      ; Python-style isolated namespace
 ```
+
+---
+
+## Installation
+
+```bash
+./lipip install optim
+# Or install the entire litorch-math bundle:
+./lipip install gh:ylecun/litorch-math
+```
+
+No native C++ compilation or external system dependencies are required.
 
 ---
 
@@ -77,18 +87,18 @@ It works seamlessly in **two modes**:
 
 ### 4. Matrix-Free Linear Conjugate Gradient ($A x = b$)
 ```scheme
-(define sol (linear-cg A b 'tol 1e-10))                ; dense SPD Tensor A
+(define sol  (linear-cg A b 'tol 1e-10))                ; dense SPD Tensor A
 (define sol2 (linear-cg (lambda (v) ...) b 'tol 1e-10)) ; matrix-free operator
 ```
 
 ---
 
 ## Demo & Tests
-- Interactive trajectory visualizer: [`examples/applied-math/optim_gui_demo.scm`](../examples/applied-math/optim_gui_demo.scm)
-- Terminal benchmark suite: [`examples/applied-math/optim_demo.scm`](../examples/applied-math/optim_demo.scm)
-- Automated tests: [`tests/test_optim.scm`](../tests/test_optim.scm)
 
-<!-- doc-nav -->
+- Interactive trajectory visualizer: [`examples/applied-math/optim_gui_demo.scm`](../../examples/applied-math/optim_gui_demo.scm)
+- Terminal benchmark suite: [`examples/applied-math/optim_demo.scm`](../../examples/applied-math/optim_demo.scm)
+- Automated tests: [`tests/test_optim.scm`](../../tests/test_optim.scm)
+
 ---
 
-← Previous: [nnlib Deep Learning](nnlib.md) · [Documentation Index](README.md) · Next: [Hardware Acceleration & OpenVINO](accelerators.md) →
+← Back to [litorch-math README](../../README.md) · Companion package: [`nummath`](../nummath/README.md)
